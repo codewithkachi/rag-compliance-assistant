@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit and API tests (offline providers)
+        run: python -m pytest tests -q
+      - name: Build index and run the evaluation harness
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m ragc.ingest
+          python -m ragc.run_eval
+      - name: Enforce retrieval quality gate
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'EOF'
+          import json
+          results = json.load(open("eval/results.json"))
+          hybrid = results["retrieval"]["hybrid"]
+          assert hybrid["hit@4"] >= 0.9, f"retrieval regressed: {hybrid}"
+          assert results["answers"]["valid_citation_rate"] >= 0.9
+          print("quality gate passed:", hybrid)
+          EOF

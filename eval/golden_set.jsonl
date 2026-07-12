@@ -1,0 +1,16 @@
+{"question": "Within how many days must an over-seven-day injury be reported under RIDDOR?", "expected_source": "riddor-2013-reporting.md", "expected_phrase": "15 days"}
+{"question": "How long must RIDDOR records of reportable incidents be kept?", "expected_source": "riddor-2013-reporting.md", "expected_phrase": "three years"}
+{"question": "Which injuries count as specified injuries under RIDDOR?", "expected_source": "riddor-2013-reporting.md", "expected_phrase": "fractures"}
+{"question": "At how many employees must an employer prepare a written health and safety policy?", "expected_source": "hswa-1974-overview.md", "expected_phrase": "five or more"}
+{"question": "What does section 7 of the Health and Safety at Work Act require of employees?", "expected_source": "hswa-1974-overview.md", "expected_phrase": "reasonable care"}
+{"question": "What does reasonably practicable mean in UK health and safety law?", "expected_source": "hswa-1974-overview.md", "expected_phrase": "balanced against"}
+{"question": "What is the difference between an improvement notice and a prohibition notice?", "expected_source": "hswa-1974-overview.md", "expected_phrase": "prohibition"}
+{"question": "What is the hierarchy of guarding for dangerous parts of machinery under PUWER?", "expected_source": "puwer-1998-work-equipment.md", "expected_phrase": "fixed enclosing guards"}
+{"question": "When must work equipment be inspected under PUWER?", "expected_source": "puwer-1998-work-equipment.md", "expected_phrase": "after installation"}
+{"question": "What training must users of work equipment receive?", "expected_source": "puwer-1998-work-equipment.md", "expected_phrase": "adequate training"}
+{"question": "Who is the responsible person under the Fire Safety Order in a workplace?", "expected_source": "fire-safety-order-2005.md", "expected_phrase": "employer"}
+{"question": "When must a fire risk assessment be reviewed?", "expected_source": "fire-safety-order-2005.md", "expected_phrase": "significant change"}
+{"question": "Can doors on fire escape routes be locked?", "expected_source": "fire-safety-order-2005.md", "expected_phrase": "never be locked"}
+{"question": "How long is a first aid at work certificate valid?", "expected_source": "first-aid-1981.md", "expected_phrase": "three years"}
+{"question": "What is the minimum first aid provision in any workplace?", "expected_source": "first-aid-1981.md", "expected_phrase": "first-aid box"}
+{"question": "How long does an emergency first aid at work course last?", "expected_source": "first-aid-1981.md", "expected_phrase": "one day"}
